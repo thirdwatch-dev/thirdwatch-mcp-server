@@ -1,5 +1,7 @@
 # Thirdwatch MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-thirdwatch-dev-thirdwatch-mcp-server-c8e48d5b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-thirdwatch-dev-thirdwatch-mcp-server-c8e48d5b)
+
 Thirdwatch MCP is a hosted remote MCP server that gives your AI assistant live public web data: jobs, candidates, company employees, local businesses, reviews, products and Indian property listings, with links back to the source.
 
 - **Endpoint:** `https://mcp.thirdwatch.dev/mcp` (Streamable HTTP)
